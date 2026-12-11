@@ -1,0 +1,109 @@
+{
+  "people": [
+    {
+      "name": "Avery Example",
+      "age": 24,
+      "password": "demo-pass-2026",
+      "email": "avery@example.com",
+      "phoneNumber": "2025550101"
+    }
+  ],
+  "planes": [
+    {
+      "planeModel": "Demo Jet 100",
+      "planeNumber": "DEMO101",
+      "planeSeatingRows": 3,
+      "planeSeatingColumns": 4,
+      "businessClassRows": 1,
+      "economySeatPrice": 6000,
+      "businessClassSeatPrice": 12000,
+      "costPerKm": 25,
+      "seats": [
+        [
+          {
+            "seatTypeClass": "Business",
+            "seatPrice": 12000,
+            "personBooked": 0
+          },
+          {
+            "seatTypeClass": "Business",
+            "seatPrice": 12000,
+            "personBooked": 0
+          },
+          {
+            "seatTypeClass": "Business",
+            "seatPrice": 12000,
+            "personBooked": 0
+          },
+          {
+            "seatTypeClass": "Business",
+            "seatPrice": 12000,
+            "personBooked": 0
+          }
+        ],
+        [
+          {
+            "seatTypeClass": "Economy",
+            "seatPrice": 6000,
+            "personBooked": 0
+          },
+          {
+            "seatTypeClass": "Economy",
+            "seatPrice": 6000,
+            "personBooked": 0
+          },
+          {
+            "seatTypeClass": "Economy",
+            "seatPrice": 6000,
+            "personBooked": 0
+          },
+          {
+            "seatTypeClass": "Economy",
+            "seatPrice": 6000,
+            "personBooked": 0
+          }
+        ],
+        [
+          {
+            "seatTypeClass": "Economy",
+            "seatPrice": 6000,
+            "personBooked": 0
+          },
+          {
+            "seatTypeClass": "Economy",
+            "seatPrice": 6000,
+            "personBooked": 0
+          },
+          {
+            "seatTypeClass": "Economy",
+            "seatPrice": 6000,
+            "personBooked": 0
+          },
+          {
+            "seatTypeClass": "Economy",
+            "seatPrice": 6000,
+            "personBooked": 0
+          }
+        ]
+      ]
+    }
+  ],
+  "journeys": [
+    {
+      "startTime": 1330,
+      "journeyTime": 100,
+      "planeNumber": "DEMO101",
+      "locationFrom": "Mumbai",
+      "locationTo": "Delhi",
+      "date": "15/01/2027"
+    },
+    {
+      "startTime": 830,
+      "journeyTime": 100,
+      "planeNumber": "DEMO101",
+      "locationFrom": "Mumbai",
+      "locationTo": "Delhi",
+      "date": "15/01/2027"
+    }
+  ]
+}
